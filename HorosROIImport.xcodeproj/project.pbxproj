@@ -1,0 +1,230 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A101 /* HorosROIImportPlugin.m in Sources */ = {isa = PBXBuildFile; fileRef = A001 /* HorosROIImportPlugin.m */; };
+		A102 /* OsiriXTypedstreamClasses.m in Sources */ = {isa = PBXBuildFile; fileRef = A002 /* OsiriXTypedstreamClasses.m */; };
+		A103 /* Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = A003 /* Info.plist */; };
+		A104 /* Horos.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A004 /* Horos.framework */; settings = {ATTRIBUTES = (Weak, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A001 /* HorosROIImportPlugin.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = HorosROIImportPlugin.m; sourceTree = "<group>"; };
+		A000 /* HorosROIImportPlugin.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = HorosROIImportPlugin.h; sourceTree = "<group>"; };
+		A002 /* OsiriXTypedstreamClasses.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = OsiriXTypedstreamClasses.m; sourceTree = "<group>"; };
+		A00B /* OsiriXTypedstreamClasses.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = OsiriXTypedstreamClasses.h; sourceTree = "<group>"; };
+		A003 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A004 /* Horos.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Horos.framework; path = "$(HOROS_FRAMEWORK_PATH)/Horos.framework"; sourceTree = "<absolute>"; };
+		A005 /* HorosROIImport.horosplugin */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HorosROIImport.horosplugin; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A201 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A104 /* Horos.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A301 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A005 /* HorosROIImport.bundle */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A302 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				A004 /* Horos.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		A303 /* HorosROIImport */ = {
+			isa = PBXGroup;
+			children = (
+				A000 /* HorosROIImportPlugin.h */,
+				A001 /* HorosROIImportPlugin.m */,
+				A00B /* OsiriXTypedstreamClasses.h */,
+				A002 /* OsiriXTypedstreamClasses.m */,
+				A304 /* Resources */,
+			);
+			path = HorosROIImport;
+			sourceTree = "<group>";
+		};
+		A304 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A003 /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		A300 = {
+			isa = PBXGroup;
+			children = (
+				A303 /* HorosROIImport */,
+				A302 /* Frameworks */,
+				A301 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A401 /* HorosROIImport */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A601;
+			buildPhases = (
+				A501 /* Sources */,
+				A201 /* Frameworks */,
+				A502 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = HorosROIImport;
+			productName = HorosROIImport;
+			productReference = A005 /* HorosROIImport.bundle */;
+			productType = "com.apple.product-type.bundle";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A700 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = A602;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en);
+			mainGroup = A300;
+			productRefGroup = A301 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A401 /* HorosROIImport */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A502 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A501 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A101 /* HorosROIImportPlugin.m in Sources */,
+				A102 /* OsiriXTypedstreamClasses.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A603 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = x86_64;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_IDENTITY = "-";
+				DEAD_CODE_STRIPPING = YES;
+				FRAMEWORK_SEARCH_PATHS = "$(HOROS_FRAMEWORK_PATH)";
+				GCC_OPTIMIZATION_LEVEL = 0;
+				INFOPLIST_FILE = HorosROIImport/Resources/Info.plist;
+				INSTALL_PATH = "$(HOME)/Library/Application Support/Horos/PlugIns";
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yourname.HorosROIImport";
+				PRODUCT_NAME = HorosROIImport;
+				SDKROOT = macosx;
+				OTHER_LDFLAGS = "-undefined dynamic_lookup";
+				WRAPPER_EXTENSION = horosplugin;
+			};
+			name = Debug;
+		};
+		A604 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = x86_64;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_IDENTITY = "-";
+				DEAD_CODE_STRIPPING = YES;
+				FRAMEWORK_SEARCH_PATHS = "$(HOROS_FRAMEWORK_PATH)";
+				GCC_OPTIMIZATION_LEVEL = s;
+				INFOPLIST_FILE = HorosROIImport/Resources/Info.plist;
+				INSTALL_PATH = "$(HOME)/Library/Application Support/Horos/PlugIns";
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yourname.HorosROIImport";
+				PRODUCT_NAME = HorosROIImport;
+				SDKROOT = macosx;
+				OTHER_LDFLAGS = "-undefined dynamic_lookup";
+				WRAPPER_EXTENSION = horosplugin;
+			};
+			name = Release;
+		};
+		A605 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		A606 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A601 /* Build configuration list for PBXNativeTarget "HorosROIImport" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A603 /* Debug */,
+				A604 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A602 /* Build configuration list for PBXProject "HorosROIImport" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A605 /* Debug */,
+				A606 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = A700 /* Project object */;
+}
